@@ -1,6 +1,6 @@
 ## Load file
 
-The first step to start an evaluation is to load an Erlang file (*.erl).  
+The first step to start a session is to load an Erlang file (*.erl).  
 To do this, select the "File" item from the menu bar, then select "Open":
 
 ![Open file](https://github.com/mistupv/cauder/blob/screens/cauder-open.png?raw=true)
@@ -15,9 +15,9 @@ For instance, loading the file `factorial.erl` from the examples folder will sho
 
 ![Load factorial](https://github.com/mistupv/cauder/blob/screens/load-factorial.png?raw=true)
 
-## Start evaluation
+## Start session
 
-To start an evaluation, you have to:
+To start the program evaluation, you have to:
 * Choose a function from the "Funs" choice box.
 * Write the input arguments for the function application.
 * Push the `START` button.
@@ -40,4 +40,4 @@ When we push the `START` button, the application will switch to the State tab an
 
 ![Start factorial](https://github.com/mistupv/cauder/blob/screens/start-factorial.png?raw=true)
 
-This means that we've started an evaluation. Congratulations! :clap::clap::clap:
+This means that we've started a debugging session. Congratulations! :clap::clap::clap:
