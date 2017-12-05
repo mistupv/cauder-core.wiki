@@ -1,5 +1,5 @@
 * [Home](https://github.com/mistupv/cauder/wiki)
 * [Compiling](https://github.com/mistupv/cauder/wiki/Compiling)
-* [Start a session](https://github.com/mistupv/cauder/wiki/Start-an-evaluation)
+* [Start a session](https://github.com/mistupv/cauder/wiki/Start-a-session)
 * [Program evaluation](https://github.com/mistupv/cauder/wiki/Program-evaluation)
 * [FAQ](https://github.com/mistupv/cauder/wiki/FAQ)
