@@ -3,7 +3,7 @@
 The first step to start an evaluation is to load an Erlang file (*.erl).  
 To do this, select the "File" item from the menu bar, then select "Open":
 
-![Open file](https://github.com/mistupv/rev-erlang/blob/screens/open-file.png?raw=true)
+![Open file](https://github.com/mistupv/cauder/blob/screens/cauder-open.png?raw=true)
 
 This will open a file dialog where you can select the Erlang file to load.
 
@@ -13,7 +13,7 @@ Once you select the file, the application will try to compile the Erlang code to
 
 For instance, loading the file `factorial.erl` from the examples folder will show the associated Core Erlang code as in the following screenshot:
 
-![Load factorial](https://github.com/mistupv/rev-erlang/blob/screens/load-factorial.png?raw=true)
+![Load factorial](https://github.com/mistupv/cauder/blob/screens/load-factorial.png?raw=true)
 
 ## Start evaluation
 
@@ -32,12 +32,12 @@ The following arguments are examples of valid input arguments:
 Let's go back to the factorial example, and assume we have successfully loaded its code.  
 Now, we choose the function `fact/1` and we write `42` as the input argument.
 
-![Input factorial](https://github.com/mistupv/rev-erlang/blob/screens/input-factorial.png?raw=true)
+![Input factorial](https://github.com/mistupv/cauder/blob/screens/input-factorial.png?raw=true)
 
 When we push the `START` button, the application will switch to the State tab and show a system composed of:
-* An empty global mailbox
+* An empty global mailbox (GM)
 * A process evaluating the function application that we specified.
 
-![Start factorial](https://github.com/mistupv/rev-erlang/blob/screens/start-factorial.png?raw=true)
+![Start factorial](https://github.com/mistupv/cauder/blob/screens/start-factorial.png?raw=true)
 
 This means that we've started an evaluation. Congratulations! :clap::clap::clap:
