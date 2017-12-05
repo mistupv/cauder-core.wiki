@@ -1,4 +1,4 @@
-We've enabled three different modes for controlling an evaluation in **CauDEr**.
+We've enabled three different modes for controlling the evaluation of a program in a debugging session.
 
 ## Manual mode
 
@@ -13,7 +13,7 @@ The fireable rule buttons are shown below the `Pid/MsgId` text box, and updated 
 * For messages, the `MsgId` is highlighted in different colours.
 
 ## Automatic mode
-The automatic mode is meant to evaluate complete programs in a fast manner.
+The automatic mode is meant to evaluate programs in a fast manner.
 
 ![Automatic mode](https://github.com/mistupv/cauder/blob/screens/automatic-mode.png?raw=true)
 
