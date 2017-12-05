@@ -2,4 +2,6 @@
 * [Compiling](https://github.com/mistupv/cauder/wiki/Compiling)
 * [Start a session](https://github.com/mistupv/cauder/wiki/Start-a-session)
 * [Program evaluation](https://github.com/mistupv/cauder/wiki/Program-evaluation)
+* [Debugging information](https://github.com/mistupv/cauder/wiki/Debugging-information)
+* [Workflow](https://github.com/mistupv/cauder/wiki/Workflow)
 * [FAQ](https://github.com/mistupv/cauder/wiki/FAQ)
