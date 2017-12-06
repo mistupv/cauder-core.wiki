@@ -17,8 +17,8 @@ Note that, if we did not have a GM, then the messages should be copied directly 
 ### Process state
 
 For each process, we show its header and its state.  
-The header is marked as:
-=============== Proc. X ===============
+The header is marked as:  
+=============== Proc. X ===============  
 where X is the `Pid` of that process.
 
 The state is composed of:
