@@ -28,7 +28,7 @@ The state is composed of:
 * EXP: The EXPression being evaluated by the process.
 
 LM shows the messages in the mailbox of the process in a similar way to GM.  
-H shows the _send_, _receive_, and _spawn_ items in reverse order (and _self and _seq_ items if full history is enabled).  
+H shows the _send_, _receive_, and _spawn_ items in reverse order (and _self_ and _seq_ items if full history is enabled).  
 ENV shows the environment (i.e., the mapping from variables to values) for the process.
 EXP shows the current Core Erlang expression under evaluation.
 
