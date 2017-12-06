@@ -26,7 +26,7 @@ The automatic mode is meant to evaluate programs in a fast manner.
 ### Normalize (forward)
 The `Normalize` button performs automatic evaluations in the forward direction (note that the steps value is not used here).
 
-Basically, the **CauDEr** ignores any actions related to scheduling messages when performing a normalizing evaluation. Hence, the evaluation stops when:
+Basically, **CauDEr** ignores any actions related to scheduling messages when performing a normalizing evaluation. Hence, the evaluation stops when:
 * The only possible actions are scheduling messages.
 * The evaluation has been completed.
 
