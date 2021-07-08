@@ -17,7 +17,7 @@ To start the application, simply execute this script:
 ```
 If everything goes well, a graphical interface will appear on your screen:
 
-![GUI screenshot](https://github.com/mistupv/cauder/blob/screens/cauder.png?raw=true)
+![GUI screenshot](https://github.com/mistupv/cauder-core/blob/screens/cauder.png)
 
 If a message similar to `-bash: ./cauder.sh: Permission denied` appears, use the following command to give permissions:
 ```
