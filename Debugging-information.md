@@ -43,7 +43,7 @@ These options also let the user choose
 
 The `Trace` tab shows the concurrent events that have taken place in the system from global perspective.
 
-![Trace tab](https://github.com/mistupv/cauder/blob/screens/trace-tab.png?raw=true)
+![Trace tab](https://github.com/mistupv/cauder-core/blob/screens/trace-tab.png)
 
 These events are always shown in-order, in a linearized fashion. The concurrent nature of Erlang program may lead to `Trace` sequences that were not expected when writing the program.
 
@@ -51,6 +51,6 @@ These events are always shown in-order, in a linearized fashion. The concurrent 
 
 When executing a rollback command, this rollback can be propagated to other dependent processes (i.e., the process that been sent a message or been spawned by the rollbacked process).
 
-![Roll Log tab](https://github.com/mistupv/cauder/blob/screens/roll-log-tab.png?raw=true)
+![Roll Log tab](https://github.com/mistupv/cauder-core/blob/screens/roll-log-tab.png)
 
 The `Roll Log` shows these rollback requests also in-order.
