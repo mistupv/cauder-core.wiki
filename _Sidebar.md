@@ -1,7 +1,7 @@
-* [Home](https://github.com/mistupv/cauder/wiki)
-* [Compiling](https://github.com/mistupv/cauder/wiki/Compiling)
-* [Start a session](https://github.com/mistupv/cauder/wiki/Start-a-session)
-* [Program evaluation](https://github.com/mistupv/cauder/wiki/Program-evaluation)
-* [Debugging information](https://github.com/mistupv/cauder/wiki/Debugging-information)
-* [Debugging sessions](https://github.com/mistupv/cauder/wiki/Debugging-sessions)
-* [FAQ](https://github.com/mistupv/cauder/wiki/FAQ)
+* [[Home|Home]]
+* [[Compiling|Compiling]]
+* [[Start a session|Start-a-session]]
+* [[Program evaluation|Program-evaluation]]
+* [[Debugging information|Debugging-information]]
+* [[Debugging sessions|Debugging-sessions]]
+* [[FAQ|FAQ]]
