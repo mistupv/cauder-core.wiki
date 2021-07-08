@@ -4,7 +4,7 @@ We've enabled three different modes for controlling the evaluation of a program 
 
 The manual mode is meant to perform step-by-step evaluations.
 
-![Manual mode](https://github.com/mistupv/cauder/blob/screens/manual-mode.png?raw=true)
+![Manual mode](https://github.com/mistupv/cauder-core/blob/screens/manual-mode.png)
 
 To use this mode, just type the Pid (or Message Id) in the `Pid/MsgId` text box, then choose any of the fireable rules.
 The fireable rule buttons are shown below the `Pid/MsgId` text box, and updated accordingly to the value of the identifier.
@@ -15,7 +15,7 @@ The fireable rule buttons are shown below the `Pid/MsgId` text box, and updated 
 ## Automatic mode
 The automatic mode is meant to evaluate programs in a fast manner.
 
-![Automatic mode](https://github.com/mistupv/cauder/blob/screens/automatic-mode.png?raw=true)
+![Automatic mode](https://github.com/mistupv/cauder-core/blob/screens/automatic-mode.png)
 
 ### Steps (forward and backward)
 1. Introduce a number of steps `N` in the `Steps` text box.
@@ -33,7 +33,7 @@ Basically, **CauDEr** ignores any actions related to scheduling messages when pe
 # Rollback mode
 The rollback mode allows you to automatically undo all the actions (in a causal-consistent way) up to a particular action.
 
-![Rollback mode](https://github.com/mistupv/cauder/blob/screens/rollback-mode.png?raw=true)
+![Rollback mode](https://github.com/mistupv/cauder-core/blob/screens/rollback-mode.png)
 
 The available rollback commands are:
 * Roll: Undo `Steps` steps in process `Pid`.
