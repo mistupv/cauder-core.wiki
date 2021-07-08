@@ -20,5 +20,5 @@ For instance, in the previous example, we can "unevaluate" the resulting express
 The reversible semantics are defined for a subset of the Core Erlang language. Core Erlang is a much simpler language than Erlang, and it is used as an intermediate language when compiling Erlang code. [Here](https://baha.github.io/intro-core-erlang-1/) you can find a brief introduction to Core Erlang. Hence, this interpreter is actually a Core Erlang interpreter.
 
 ## Then, why am I able to provide Erlang terms as input arguments?
-[We convert](https://github.com/mistupv/rev-erlang/blob/master/src/utils.erl#L294) Erlang terms to Core Erlang terms before starting the evaluation.
+[We convert](https://github.com/mistupv/cauder-core/blob/master/src/utils.erl#L495-L513) Erlang terms to Core Erlang terms before starting the evaluation.
 
